@@ -1,0 +1,82 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Introduction",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Declarative Knowledge",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Inference",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Resolution",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Resolution Strategies",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Nonmonotonic Reasoning",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Induction",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Reasoning with Uncertain Beliefs",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Knowledge and Belief",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Metaknowledge and Metareasoning",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. State and Change",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Planning",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Intelligent-Agent Architecture",
+    "part": "1987 edition · Chapters"
+  },
+  {
+    "file": "docs/appendix-a.md",
+    "title": "Appendix A. Independent practice",
+    "part": "Appendix"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-chapter review",
+    "part": "Guide"
+  }
+]
